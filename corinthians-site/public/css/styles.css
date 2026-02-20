@@ -1,0 +1,21 @@
+:root{
+  --cor-black:#000000;
+  --cor-white:#ffffff;
+  --accent:#f2f2f2;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#222}
+.badge-logo{background:var(--cor-white); color:var(--cor-black); font-weight:700; padding:6px 10px; border-radius:4px}
+.hero{background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=40a3e2b1b4f9d2b6') center/cover no-repeat;}
+.player-avatar{width:72px;height:72px;border-radius:50%;background:#111;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.card{border:0}
+section{padding-top:40px;padding-bottom:40px}
+@media (max-width:768px){
+  .hero{padding:40px 0}
+}
+
+/* Small helper styles */
+.object-fit-cover{object-fit:cover}
+
+/* Accessibility focus */
+a:focus{outline:3px solid rgba(0,0,0,0.12); outline-offset:3px}
